@@ -6,25 +6,25 @@ cask "tfgen" do
     end
   end
 
-  version "0.3.1"
+  version "0.3.2"
 
   on_macos do
     on_arm do
-      sha256 "0fd0b387e38fc8b14abf355fa7585a17ad4154f4f08737a33ae2277aedf4d80b"
+      sha256 "70722d82e65d256c52eaefcd6a80ed7c382f1a08ed4a6b42afe20532f05ab7ea"
       url "https://github.com/litebitus/yaml-dsl-terraform-generator/releases/download/v#{version}/tfgen_#{version}_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "1c0de33d9b5cd04668cd0b69e32e83f291725a2315abf2ebfcd7656930a065cc"
+      sha256 "9244ede48546051c2fec8e2dc3902250f2d33adba203ff1d583ed1858801235e"
       url "https://github.com/litebitus/yaml-dsl-terraform-generator/releases/download/v#{version}/tfgen_#{version}_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "81e2a30c8c716ebc205f9e5feb1840ea7d84c8d125a85823e692c71468c281ce"
+      sha256 "7d0f85038baada0f7014c0e1177ff6ac97e1f7960a810c10c58d5788fe739a2c"
       url "https://github.com/litebitus/yaml-dsl-terraform-generator/releases/download/v#{version}/tfgen_#{version}_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "f7001860932866f77cb7a6a69f8a453eb347e8d4f7146b829820b932da8e10fd"
+      sha256 "663e6e6543a220f73ebff392d357b06e17e9cab3512673d602c07e7a09e6b6d4"
       url "https://github.com/litebitus/yaml-dsl-terraform-generator/releases/download/v#{version}/tfgen_#{version}_linux_amd64.tar.gz"
     end
   end
